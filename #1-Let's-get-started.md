@@ -15,6 +15,13 @@ Before diving into our progress, here’s a quick rundown of our roles within th
 
 Our teamwork is built on strong collaboration, and we are using agile development principles to ensure steady progress.
 
+## Time used this week
+- Alex:
+- Felix: 7h
+- Len: 
+- Margot:
+- Simon: 
+
 ## About the Game
 
 The goal of our game is a fast-paced 3D aerial combat experience, where players control paper planes in an office setting. The twist? The weapons are everyday office items! Expect to launch rubber bands, fire stapler rounds, and use sticky tape traps to outmaneuver your enemies. We hope to features both single-player and multiplayer modes, offering a mix of structured campaigns and free-for-all dogfights.
