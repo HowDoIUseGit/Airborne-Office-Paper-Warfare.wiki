@@ -3,11 +3,11 @@
 Welcome back to our second development blog! After laying the groundwork for our paper plane combat game last week, we dove into some major features that will shape the gameplay experience. This week, we focused on introducing multiplayer functionality, refining our shooting mechanics, and beginning work on a minimap for better situational awareness.
 
 # Time used this week
-Alex:
-Felix: 12h
-Len:
-Margot:
-Simon:
+- Alex:
+- Felix: 12h
+- Len:
+- Margot:
+- Simon:
 
 
 # Multiplayer Implementation
