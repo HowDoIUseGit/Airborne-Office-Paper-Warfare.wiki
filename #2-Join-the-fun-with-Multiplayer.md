@@ -2,6 +2,14 @@
 
 Welcome back to our second development blog! After laying the groundwork for our paper plane combat game last week, we dove into some major features that will shape the gameplay experience. This week, we focused on introducing multiplayer functionality, refining our shooting mechanics, and beginning work on a minimap for better situational awareness.
 
+# Time used this week
+Alex:
+Felix: 12h
+Len:
+Margot:
+Simon:
+
+
 # Multiplayer Implementation
 
 One of the biggest steps forward this week was the addition of multiplayer. Players can now create a lobby that others can join, making real-time aerial battles possible! This required a lot of behind-the-scenes work to ensure seamless connection handling, synchronization between players, and a smooth experience overall.
@@ -13,9 +21,8 @@ At the moment, our lobby system is still in its early stages, but it allows play
 
 # Bullet Shooting Overhaul
 
-After testing our initial shooting mechanic, we realized it needed an overhaul. The new bullet script improves accuracy, responsiveness, and interaction with different in-game elements. We also adjusted hit detection to make aerial dogfights feel more dynamic and satisfying.
-
-With these changes, players can expect smoother shooting mechanics that allow for more precise and strategic combat. We plan to expand on this system further by introducing different types of ammunition based on office supplies—think rubber band machine guns, stapler shots, and more!
+After testing our initial shooting mechanic, we realized it needed an overhaul. The new bullet script is now suited for multiplayer purposes. The playable planes also got a hitbox which is based on their mesh. Because of the distinct shape of paper planes a mesh collider was used in sted of the usual box or capsule colliders. While this allows for better suited hitboxes it also takes more processing power aswell as makes the calculation for different damage areas harder. We chose this approach to reduce the sorrow for the players if they think they shouldn't get hit by a projectile because the model isn't hit but the hitbox is bigger than that. We might need to reiterate this decision in the future if we are in the need for more processing power.
+This new approach needs some testing now. Before that we want to create first weapon and projectile assets to make the testing more fun.
 
 # Minimap Development Begins
 
