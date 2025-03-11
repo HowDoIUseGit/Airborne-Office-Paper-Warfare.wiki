@@ -7,7 +7,7 @@ Welcome back to our second development blog! After laying the groundwork for our
 - Felix: 12h
 - Len:
 - Margot:
-- Simon:
+- Simon: 7h
 
 
 # Multiplayer Implementation
