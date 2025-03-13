@@ -7,7 +7,7 @@ Here’s a breakdown of what’s new:
 - Alex:
 - Felix: 3,5h
 - Len: 4,5h
-- Margot:
+- Margot: 5h
 - Simon: 5h
 
 
@@ -16,6 +16,10 @@ Here’s a breakdown of what’s new:
 ## Loading bar
 
 To enhance the player experience during scene transitions, we’ve added a loading bar for the title screen. This visual indicator ensures players know the game is actively loading and provides a smoother transition into the main menu. No more staring at a blank screen wondering if the game is working! The loading bar dynamically updates based on the progress of the scene load, giving players a clear sense of how much longer they’ll need to wait.
+
+## Titlescreen
+
+Our Unity game now has a title screen. It sets the tone, and provides smooth navigation for starting the game, exiting the gamee or adjusting settings. Built with Unity’s UI Toolkit & Canvas System, it ensures a seamless transition into the game. More refinements coming soon—stay tuned!
 
 ## Titlescreen - working buttons
 
@@ -43,6 +47,11 @@ A new feature was implemented: icons that are visible only on the minimap to hel
 To ease the future development we created a first software architecture which you can see in the following picture. With future updates this might change and needs to account for more parts of the game. It's an unfinished version which will get finalized in the coming week. That version might still change in the future with more knowledge about the unity framework. With the next version changes of the folder structure of the unity project will also start to address the differences between the wanted architecture and the current state.
 ![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/Planned_Architecture.drawio.png)
 
+## First map
+
+Our first 3D map is ready! We've modeled an office environment with textures, bringing our game world to life. While it looks great, it currently has no collision and still needs whiteboxing for testing and optimization.
+
+
 # What’s Next?
 
 Our next steps will be:
@@ -52,5 +61,7 @@ Our next steps will be:
 - Finalizing player lobbys
 
 - Blueprint for the player general settings
+
+- Whiteboxing the map to make it playable
 
 We’re excited about the progress we’ve made and can’t wait to keep improving the game! Stay tuned for next week’s updates, and as always, happy flying!
