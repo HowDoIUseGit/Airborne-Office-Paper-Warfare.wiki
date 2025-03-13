@@ -5,7 +5,7 @@ Here’s a breakdown of what’s new:
 
 # Time used this week
 - Alex:
-- Felix: 
+- Felix: 3,5h
 - Len:
 - Margot:
 - Simon: 5h
@@ -29,6 +29,11 @@ The room list, which displays all available lobbies, has received some attention
 - Displaying all currently available lobbys
 - Automatic lobby List Refresh
 Even tho both functions are not fully ready yet due to a bug, which only lets the players see available lobbies if they were in the lobby scene while the lobby was created, the base was already set this week.
+
+## Planned Architecture
+
+To ease the future development we created a first software architecture which you can see in the following picture. With future updates this might change and needs to account for more parts of the game. It's an unfinished version which will get finalized in the coming week. That version might still change in the future with more knowledge about the unity framework. With the next version changes of the folder structure of the unity project will also start to address the differences between the wanted architecture and the current state.
+![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/Planned_Architecture.drawio.png)
 
 # What’s Next?
 
