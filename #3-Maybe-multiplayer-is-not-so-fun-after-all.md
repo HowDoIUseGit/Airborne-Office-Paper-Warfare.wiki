@@ -51,6 +51,7 @@ To ease the future development we created a first software architecture which yo
 
 Our first 3D map is ready! We've modeled an office environment with textures, bringing our game world to life. While it looks great, it currently has no collision and still needs whiteboxing for testing and optimization.
 
+![MapScreenshot](https://github.com/user-attachments/assets/7d14e81d-addb-4ec4-9ffa-79805c2eee1d)
 
 # What’s Next?
 
