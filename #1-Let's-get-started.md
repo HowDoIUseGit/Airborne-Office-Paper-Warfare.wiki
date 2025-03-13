@@ -20,7 +20,7 @@ Our teamwork is built on strong collaboration, and we are using agile developmen
 - Felix: 7h
 - Len: 
 - Margot:
-- Simon: 
+- Simon: 6h
 
 ## About the Game
 
