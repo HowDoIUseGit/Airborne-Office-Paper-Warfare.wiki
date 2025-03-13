@@ -6,7 +6,7 @@ Here’s a breakdown of what’s new:
 # Time used this week
 - Alex:
 - Felix: 3,5h
-- Len:
+- Len: 4,5h
 - Margot:
 - Simon: 5h
 
@@ -29,6 +29,13 @@ The room list, which displays all available lobbies, has received some attention
 - Displaying all currently available lobbys
 - Automatic lobby List Refresh
 Even tho both functions are not fully ready yet due to a bug, which only lets the players see available lobbies if they were in the lobby scene while the lobby was created, the base was already set this week.
+
+## Minimap Improvements
+
+Work continued on the minimap this week to ensure it functions correctly in multiplayer matches. The minimap should now properly track all players in a session, providing a more reliable overview of the battlefield. Additionally, some design improvements were made to enhance visibility and usability.
+![Minimap in Scene](https://github.com/user-attachments/assets/c0136c3f-3cbb-4c5b-8b21-6c9319ece0f3)
+
+A new feature was implemented: icons that are visible only on the minimap to help players better identify key locations and other players. However, there is still a small issue — these icons currently rotate with the player’s movement when they shouldn’t. Fixing this behavior is a priority for the next iteration.
 
 ## Planned Architecture
 
