@@ -63,6 +63,6 @@ Our next steps will be:
 
 - Blueprint for the player general settings
 
-- Whiteboxing the map to make it playable
+- Adding lightning and collision to the map
 
 We’re excited about the progress we’ve made and can’t wait to keep improving the game! Stay tuned for next week’s updates, and as always, happy flying!
