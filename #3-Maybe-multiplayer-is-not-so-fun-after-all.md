@@ -4,7 +4,7 @@ This week, we’ve made significant progress on a variety of different topcis. W
 Here’s a breakdown of what’s new:
 
 # Time used this week
-- Alex:
+- Alex: 8h
 - Felix: 3,5h
 - Len: 4,5h
 - Margot: 5h
@@ -46,6 +46,20 @@ A new feature was implemented: icons that are visible only on the minimap to hel
 
 To ease the future development we created a first software architecture which you can see in the following picture. With future updates this might change and needs to account for more parts of the game. It's an unfinished version which will get finalized in the coming week. That version might still change in the future with more knowledge about the unity framework. With the next version changes of the folder structure of the unity project will also start to address the differences between the wanted architecture and the current state.
 ![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/Planned_Architecture.drawio.png)
+
+## New Objects and PBR Textures 
+Added some new Models the Plane and first Design for a fragged Plane
+![Paperwarfare Objects 1](https://github.com/user-attachments/assets/f8b1379e-23b7-4445-a835-c2f3ab622c38)
+
+Added a Plane with attached Paper Straws and Paper Balls
+![Armed Plane 1](https://github.com/user-attachments/assets/e5ef85c7-6974-48ad-a5f4-1f81890c9677)
+![Paperball](https://github.com/user-attachments/assets/1b5fd8df-483c-4f3d-baa7-9e0e59394586)
+
+Created three PBR (Physically Based Rendering) Textures for future Models
+![Metall](https://github.com/user-attachments/assets/886d7219-6bd8-4704-823c-7b63a178372e)
+![Wood](https://github.com/user-attachments/assets/6b80ef4b-18ce-4fa0-8af3-402c16e69a54)
+![Sand](https://github.com/user-attachments/assets/0b8a80e4-352d-405d-824d-c135a58def74)
+
 
 ## First map
 
