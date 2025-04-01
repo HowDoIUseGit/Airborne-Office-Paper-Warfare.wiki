@@ -1,4 +1,4 @@
-# Development Blog: Week 4- some title
+# Development Blog: Week 4 - Structuring for the future 
 
 some intro
 
@@ -26,6 +26,6 @@ Our next steps will be:
 
 - Introducing the new designed weapons and ammunition to the game
 - Completing the class diagram mentioned in last weeks update
-- 
+- Designing and implementing the complete lobby and prelobby
 
 We’re excited about the progress we’ve made and can’t wait to keep improving the game! Stay tuned for next week’s updates, and as always, happy flying!
