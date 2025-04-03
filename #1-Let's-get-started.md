@@ -18,7 +18,7 @@ Our teamwork is built on strong collaboration, and we are using agile developmen
 ## Time used this week
 - Alex:
 - Felix: 7h
-- Len: 
+- Len: 4h
 - Margot:
 - Simon: 6h
 
