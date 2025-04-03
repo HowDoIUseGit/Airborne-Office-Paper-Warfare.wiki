@@ -5,7 +5,7 @@ Welcome back to our second development blog! After laying the groundwork for our
 # Time used this week
 - Alex:
 - Felix: 12h
-- Len:
+- Len: 6h
 - Margot:
 - Simon: 7h
 
