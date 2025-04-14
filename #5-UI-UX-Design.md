@@ -34,7 +34,7 @@ We started introducing player stats and as a first asset introduce health bars f
 
 With dummy weapons working we did a new overhaul and introduced a new weapon system which makes developing new weapons with different functions easier. For now we have normal projectile weapons in paper shooters and a homing weapon with the pencil shooter. Pictures will follow once we have the assets ready. Also while each weapon has its own projectiles they are not fixed on this specific projectile so we may introduce different ammunition for the same weapon.
 
-##Weapon Swapping
+## Weapon Swapping
 We created a small weapon swapping system as first method to personalize your playstyle. In the future we want to introduce a customization menu where you can edit your own plane to suit your taste.
 
 ![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/WeaponSwap1.jpg)
