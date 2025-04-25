@@ -8,7 +8,7 @@ Here’s a breakdown of what’s new:
 - Felix: 12h
 - Len: 
 - Margot: 
-- Simon: 13h
+- Simon: 19.75h
 
 
 # UI/UX
