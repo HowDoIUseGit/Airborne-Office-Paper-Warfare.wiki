@@ -13,7 +13,7 @@ Here’s a breakdown of what’s new:
 
 # UI/UX
 
-## Lobby and Pre-Lobby
+## Lobby
 
 First impressions matter, and the lobby is often the first thing users see when they enter our platform. The old design was functional but needed a visual upgrade. This is the reason why we reworked the design and tried to match it with our new loading and title screen design from last week. To match it, we did the following:
 
@@ -24,6 +24,32 @@ First impressions matter, and the lobby is often the first thing users see when 
 ![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/_prelobby_01.png)
 ![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/_prelobby_02.png)
 ![](https://github.com/HowDoIUseGit/Airborne-Office-Paper-Warfare/blob/main/Blog/_prelobby_03.png)
+
+## 🛠️ Pre-Lobby Redesign
+
+The ingame lobby has also received a complete design overhaul.  
+Not only is the visual experience much cleaner now, but functionality has also improved significantly:  
+**All players currently in the lobby are now displayed in real-time.** So you will know weather all your friend are in your lobby and you can start the game or not. You are playing with randoms? No Problem! the player counter will tell you if your lobby is full or if you can wait for more people to join your room.
+This allows for better coordination and feedback before starting a match.
+
+## 🌐 Global Options – Player Names
+
+Players are now automatically assigned a default player name (Pilot#xxxx) when starting the game.  
+More importantly, **players can now change their nickname at any time** via the global options. But please keep in mind that your changes to your name only apply for rooms you joined after changing your name!  
+This name is used across the game and is visible to others in lobbies.
+
+## 🐞 Bug Fixes
+
+### ✅ TabChanger Glance/Filter Button
+
+The `TabChanger` component previously failed to switch correctly when using the Glance/Filter buttons.  
+This issue is now resolved – buttons work as intended, and players can switch views without issue.
+
+### ✅ Room Creation Issue
+
+Previously, players could only create a single room per session.  
+After leaving the first created room, the game required a restart to create another one.  
+**This bug has been fixed!** Players can now create and leave as many rooms as they like in one session without any problems.
 
 ## Introduction of HP Bars
 
