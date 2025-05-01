@@ -6,7 +6,7 @@ Welcome back to our second development blog! After laying the groundwork for our
 - Alex:
 - Felix: 12h
 - Len: 6h
-- Margot:
+- Margot: 0h
 - Simon: 7h
 
 
