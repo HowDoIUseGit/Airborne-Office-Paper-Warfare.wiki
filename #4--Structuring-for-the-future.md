@@ -8,7 +8,7 @@ Here’s a breakdown of what’s new:
 - Alex: 
 - Felix: 4h
 - Len: 
-- Margot: 
+- Margot: 1h
 - Simon: 3.5h
 
 
