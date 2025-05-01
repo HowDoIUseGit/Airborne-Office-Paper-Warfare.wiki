@@ -7,7 +7,7 @@ Here’s a breakdown of what’s new:
 - Alex: 
 - Felix: 12h
 - Len: 
-- Margot: 
+- Margot: 5h
 - Simon: 19.75h
 
 
