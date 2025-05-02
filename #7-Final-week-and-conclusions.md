@@ -78,3 +78,11 @@ But also having no data at all can be very helpful if interpreted correctly. Eve
 * learning how to structure the game code before starting to acutally code is important to have a cleaner, easier to use code base
 * having people to test the game/game features who have nothing to do with the project helps to find bugs, therefore that should be done very early in the development until the project is finished
 * designing is a pain in the ass, find someone to do it for you if you dont enjoy it doing it yourself
+
+# Time spend for the project
+
+* Alex:
+* Len: 32.5h
+* Margot: 30.5h
+* Felix: 48.5h
+* Simon: 50h
