@@ -72,3 +72,9 @@ But also having no data at all can be very helpful if interpreted correctly. Eve
 
 # Lessons learnt
 
+* multiplayer games are by far more complex than a singeplayer game
+* deviding the game into smaller independent parts makes it easier to code
+* to build an successful game you have to believe into what you are making and you should do it because you find joy by doing so
+* learning how to structure the game code before starting to acutally code is important to have a cleaner, easier to use code base
+* having people to test the game/game features who have nothing to do with the project helps to find bugs, therefore that should be done very early in the development until the project is finished
+* designing is a pain in the ass, find someone to do it for you if you dont enjoy it doing it yourself
