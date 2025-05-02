@@ -7,7 +7,7 @@ Here’s a breakdown of what’s new:
 # Time used this week
 - Alex: 
 - Felix: 4h
-- Len: 
+- Len: 2h
 - Margot: 1h
 - Simon: 3.5h
 
@@ -15,6 +15,10 @@ Here’s a breakdown of what’s new:
 # UI
 
 This week, we’ve given our Title Screen and Loading Screen a fresh new look! We’ve updated the UI with new background artwork that better aligns with our game’s theme and name, creating a more cohesive and immersive visual experience. Alongside the aesthetic upgrades, we’ve also made some important UX changes to streamline navigation. Previously, the Options and Exit buttons were specific to the Title Screen, but we’ve decided to shift to a new approach. Now, the Options button will be accessible from every scene, ensuring players can easily adjust settings no matter where they are in the game. This change not only simplifies the Title Screen but also improves overall usability, making it quicker and more intuitive for players to customize their experience.
+
+## Minimap
+
+We also addressed an issue with the minimap system where the player's plane was incorrectly rotating in 3D, causing it to appear side-on in the minimap view. Since minimaps should present a top-down perspective, this behavior was both visually confusing and incorrect. The issue has now been patched, and the plane's representation on the minimap remains locked to a flat, top-down view as intended.
 
 # Playerstats and weapon handling
 
