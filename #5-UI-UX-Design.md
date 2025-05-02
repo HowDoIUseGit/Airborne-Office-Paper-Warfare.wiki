@@ -6,7 +6,7 @@ Here’s a breakdown of what’s new:
 # Time used this week
 - Alex: 
 - Felix: 12h
-- Len: 
+- Len: 6h
 - Margot: 5h
 - Simon: 19.75h
 
@@ -31,6 +31,13 @@ The ingame lobby has also received a complete design overhaul.
 Not only is the visual experience much cleaner now, but functionality has also improved significantly:  
 **All players currently in the lobby are now displayed in real-time.** So you will know weather all your friend are in your lobby and you can start the game or not. You are playing with randoms? No Problem! the player counter will tell you if your lobby is full or if you can wait for more people to join your room.
 This allows for better coordination and feedback before starting a match.
+
+## 🗺️ Minimap Visual Improvements
+The minimap received a visual overhaul to better fit the game's aesthetic and improve clarity during gameplay.
+We refined its look to make it more cohesive with the rest of the UI and added polish to its appearance.
+In addition, we worked on smoothing out its behavior and responsiveness, making it more fluid when tracking player positions and movements. This should offer a more seamless and readable experience mid-game, especially in fast-paced moments.
+
+![Frame](https://github.com/user-attachments/assets/20f59b79-e695-4318-b5a7-5d8c9cf55479)
 
 ## 🌐 Global Options – Player Names
 
