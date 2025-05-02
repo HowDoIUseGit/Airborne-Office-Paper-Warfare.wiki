@@ -81,7 +81,7 @@ But also having no data at all can be very helpful if interpreted correctly. Eve
 
 # Time spend for the project
 
-* Alex:
+* Alex: 28.5h
 * Len: 32.5h
 * Margot: 30.5h
 * Felix: 48.5h
