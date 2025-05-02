@@ -102,6 +102,8 @@ Players can now fly through rotating rainbow cubes scattered throughout the map 
 - Are synchronized across the network using Photon  
 - Always equip a **different** weapon than the one currently held  
 
+![WeaponPickup](https://github.com/user-attachments/assets/7b504b7f-98db-4a03-b9ff-a2e8e1a019ac)
+
 This mechanic keeps gameplay varied and encourages exploration of different weapon types.
 
 ## 💥 Ammo System
@@ -116,6 +118,9 @@ Ammo refill pickups have been introduced as a second pickup type. These:
 - Have their own unique **spawn points**  
 - Appear as animated, glowing pickups (see below)  
 - Use the same respawn system as weapon pickups
+
+![AmmoPick](https://github.com/user-attachments/assets/edcce0d2-7950-4a06-801b-f7d9c209e345)
+
 
 ## 🧠 Smart Spawn Management
 
